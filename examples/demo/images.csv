@@ -1,0 +1,7 @@
+page,url,image,source_line,status,alt_present,alt,src,srcset,data_src,role,aria_hidden
+1,https://docs.example.test/gallery,1,2,missing,False,,fern.png,,,,
+1,https://docs.example.test/gallery,2,3,empty_review,True,,divider.png,,,presentation,
+1,https://docs.example.test/gallery,3,4,text_present,True,A marked trail beside a creek.,trail.png,,,,
+1,https://docs.example.test/gallery,4,5,whitespace_review,True,   ,blank.png,,,,
+2,https://docs.example.test/settings,1,2,text_present,True,Settings,gear.png,,,,
+2,https://docs.example.test/settings,2,3,ambiguous_attributes_review,True,First value,warning.png,,,,

@@ -1,0 +1,31 @@
+{
+  "mode": "demo",
+  "pages": [
+    {
+      "captured_at": "2026-12-24T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "url": "https://docs.example.test/gallery",
+      "path": "gallery.html"
+    },
+    {
+      "captured_at": "2026-12-24T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "url": "https://docs.example.test/settings",
+      "path": "settings.html"
+    },
+    {
+      "captured_at": "2026-12-24T00:00:00Z",
+      "status": "failed",
+      "success": false,
+      "http_status": 503,
+      "truncated": false,
+      "url": "https://docs.example.test/unavailable"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "image-alt-audit",
+  "description": "Inventory image alt attributes in returned HTML, separating missing, empty, whitespace and present text with source-linked review reports.",
+  "topics": [
+    "python",
+    "accessibility",
+    "images",
+    "html-audit"
+  ]
+}
